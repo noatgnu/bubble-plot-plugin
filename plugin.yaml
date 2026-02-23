@@ -4,6 +4,7 @@ plugin:
   name: "Bubble Plot Heat Map"
   description: "Create interactive bubble plot heat maps where bubble size and color represent intensity values across features and samples"
   version: "1.0.0"
+  repository: "https://github.com/noatgnu/bubble-plot-plugin"
   author: "CauldronGO Team (based on noatgnu/bubble-plot)"
   category: "visualization"
   icon: "bubble_chart"
