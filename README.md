@@ -1,5 +1,19 @@
 # Bubble Plot Heat Map
 
+
+## Installation
+
+**[⬇️ Click here to install in Cauldron](http://localhost:50060/install?repo=https%3A%2F%2Fgithub.com%2Fnoatgnu%2Fbubble-plot-plugin)** _(requires Cauldron to be running)_
+
+> **Repository**: `https://github.com/noatgnu/bubble-plot-plugin`
+
+**Manual installation:**
+
+1. Open Cauldron
+2. Go to **Plugins** → **Install from Repository**
+3. Paste: `https://github.com/noatgnu/bubble-plot-plugin`
+4. Click **Install**
+
 **ID**: `bubble-plot`  
 **Version**: 1.0.0  
 **Category**: visualization  
@@ -11,8 +25,9 @@ Create interactive bubble plot heat maps where bubble size and color represent i
 
 ## Runtime
 
-- **Type**: `python`
-- **Script**: `bubble_plot.py`
+- **Environments**: `python`
+
+- **Entrypoint**: `bubble_plot.py`
 
 ## Inputs
 
@@ -81,11 +96,17 @@ Output resolution in dots per inch (higher values = better quality but larger fi
 
 ## Requirements
 
-- **Python**: >=3.8
-- **Python Packages**:
-  - pandas>=2.0.0
-  - numpy>=1.24.0
-  - matplotlib>=3.7.0
+- **Python Version**: >=3.8
+
+### Python Dependencies (External File)
+
+Dependencies are defined in: `requirements.txt`
+
+- `pandas>=2.0.0`
+- `numpy>=1.24.0`
+- `matplotlib>=3.7.0`
+
+> **Note**: When you create a custom environment for this plugin, these dependencies will be automatically installed.
 
 ## Usage
 
